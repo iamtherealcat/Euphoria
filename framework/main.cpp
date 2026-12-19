@@ -1,6 +1,7 @@
 #include "headers/menu.hpp"
 #include "headers/render.hpp"
 #include "headers/textures.hpp"
+#include "headers/model.hpp"
 #include "tests/replay.hpp"
 #include "../thirdparty/imgui/imgui_impl_win32.h"
 #include "../thirdparty/imgui/imgui_impl_dx11.h"
@@ -68,6 +69,7 @@ struct Client {
     HINSTANCE instance;
     dx11::Render render;
     dx11::Textures textures;
+    dx11::Model model;
     Assets assets;
     float baked=0;
     // returns false only when the resources are damaged
@@ -82,6 +84,7 @@ struct Client {
     }
     void Draw(Menu& menu){
         ImGui::Render();
+        model.Draw(menu.figures);
         render.Draw();
     }
 };
@@ -150,6 +153,7 @@ int Run(HINSTANCE instance,const Options& options){
     if(!LoadFonts(instance,client.assets,client.baked=1))return 3;
     if(!ImGui_ImplWin32_Init(hwnd)||!ImGui_ImplDX11_Init(render.device.Get(),render.context.Get()))return 4;
     if(!client.textures.Load(instance,render,client.assets,options.scene.empty()?nullptr:options.scene.c_str()))return 9;
+    if(!client.model.Load(instance,render,client.textures,client.assets))return 10;
     int status=0;
     {
         Menu menu(client.assets);

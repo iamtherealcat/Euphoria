@@ -27,6 +27,12 @@
     <None Include="data\fonts\Inter-OFL.txt" />
     <None Include="data\fonts\InterDisplay-Bold.ttf" />
     <None Include="data\scene\desert.png" />
+    <None Include="data\model\agent.bin" />
+    <None Include="data\model\hat.png" />
+    <None Include="data\model\head.png" />
+    <None Include="data\model\legs.png" />
+    <None Include="data\model\body.png" />
+    <None Include="data\model\gloves.png" />
     <None Include="tests\inputs.inc" />
     <None Include="tests\trajectory.inc" />
     <None Include="..\thirdparty\imgui\LICENSE.txt" />
@@ -57,6 +63,7 @@
   <ItemGroup>
     <ClInclude Include="headers\render.hpp" />
     <ClInclude Include="headers\textures.hpp" />
+    <ClInclude Include="headers\model.hpp" />
     <ClInclude Include="headers\catalog.hpp" />
     <ClInclude Include="headers\menu.hpp" />
     <ClInclude Include="headers\skeleton.hpp" />

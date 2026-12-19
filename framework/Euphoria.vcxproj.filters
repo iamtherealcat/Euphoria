@@ -4,6 +4,7 @@
     <Filter Include="framework"><UniqueIdentifier>{6834B8E2-37E8-559F-87B2-DBEEDB1D7D4E}</UniqueIdentifier></Filter>
     <Filter Include="framework\data"><UniqueIdentifier>{740AEF97-99DB-50F8-A527-5331344AB517}</UniqueIdentifier></Filter>
     <Filter Include="framework\data\fonts"><UniqueIdentifier>{46DF946A-A2ED-513B-8722-D4124E7AB31A}</UniqueIdentifier></Filter>
+    <Filter Include="framework\data\model"><UniqueIdentifier>{9F965E92-A1E6-44E0-9A92-7353364DEA72}</UniqueIdentifier></Filter>
     <Filter Include="framework\data\scene"><UniqueIdentifier>{9A22B74D-15FA-5D46-9F6D-15DCF5415C32}</UniqueIdentifier></Filter>
     <Filter Include="framework\headers"><UniqueIdentifier>{EF06AF6A-933D-5A34-96C9-385F157FA723}</UniqueIdentifier></Filter>
     <Filter Include="framework\helpers"><UniqueIdentifier>{9F0AAAF8-2459-5C20-BF9D-C2F101744414}</UniqueIdentifier></Filter>
@@ -19,6 +20,12 @@
     <None Include="data\fonts\Inter-OFL.txt"><Filter>framework\data\fonts</Filter></None>
     <None Include="data\fonts\InterDisplay-Bold.ttf"><Filter>framework\data\fonts</Filter></None>
     <None Include="data\scene\desert.png"><Filter>framework\data\scene</Filter></None>
+    <None Include="data\model\agent.bin"><Filter>framework\data\model</Filter></None>
+    <None Include="data\model\hat.png"><Filter>framework\data\model</Filter></None>
+    <None Include="data\model\head.png"><Filter>framework\data\model</Filter></None>
+    <None Include="data\model\legs.png"><Filter>framework\data\model</Filter></None>
+    <None Include="data\model\body.png"><Filter>framework\data\model</Filter></None>
+    <None Include="data\model\gloves.png"><Filter>framework\data\model</Filter></None>
     <None Include="tests\inputs.inc"><Filter>framework\tests</Filter></None>
     <None Include="tests\trajectory.inc"><Filter>framework\tests</Filter></None>
     <None Include="..\thirdparty\imgui\LICENSE.txt"><Filter>thirdparty\imgui</Filter></None>
@@ -49,6 +56,7 @@
   <ItemGroup>
     <ClInclude Include="headers\render.hpp"><Filter>framework\headers</Filter></ClInclude>
     <ClInclude Include="headers\textures.hpp"><Filter>framework\headers</Filter></ClInclude>
+    <ClInclude Include="headers\model.hpp"><Filter>framework\headers</Filter></ClInclude>
     <ClInclude Include="headers\catalog.hpp"><Filter>framework\headers</Filter></ClInclude>
     <ClInclude Include="headers\menu.hpp"><Filter>framework\headers</Filter></ClInclude>
     <ClInclude Include="headers\skeleton.hpp"><Filter>framework\headers</Filter></ClInclude>
